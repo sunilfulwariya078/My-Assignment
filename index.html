@@ -1,0 +1,773 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sunil Assignments</title>
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet"href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+
+/* BASIC SETTINGS */
+        * {  font-family: Georgia, serif;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: #f4f5ff;
+            color: #101b45;
+        }
+
+/* MINIMAL BACK BUTTON */
+.back-btn {
+    position: fixed;
+    top: 20px;
+    left: 25px;
+    z-index: 999999;
+
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 5px 12px 5px 5px;
+
+    color: #3b2418;
+    background: #ffffff;
+    border: 1px solid #e5d2bd;
+    border-radius: 40px;
+
+    font-family: Georgia, serif;
+    font-size: 15px;
+    font-weight: bold;
+    font-style: normal;
+    text-decoration: none;
+
+    box-shadow: 0 4px 12px rgba(59,36,24,0.12);
+    transition: 0.3s ease;
+}
+
+.back-icon {
+    width: 38px;
+    height: 38px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #c49a6c;
+    color: #3b2418;
+    border-radius: 50%;
+
+    transition: 0.3s ease;
+}
+
+.back-btn:hover {
+    background: #3b2418;
+    color: white;
+    transform: translateX(-3px);
+}
+
+.back-btn:hover .back-icon {
+    background: #fff5e8;
+}
+
+
+        /* HEADER */
+        header {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            padding: 75px 20px 40px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 34px;
+            font-weight: 800;
+            letter-spacing: 1px;
+        }
+
+        header h1 span {
+            color: white;
+        }
+
+        header p {
+            margin-top: 10px;
+            font-size: 16px;
+            color: #eeeeff;
+        }
+
+        /* PAGE HEADING */
+        .heading {
+            text-align: center;
+            margin-top: 35px;
+            font-size: 32px;
+            font-weight: 800;
+            color: #101b45;
+        }
+
+        .subheading {
+            text-align: center;
+            color: #68718a;
+            margin: 10px 0 30px;
+            font-size: 16px;
+        }
+
+        /* CARDS LAYOUT */
+        .cards {
+            width: 92%;
+            max-width: 1400px;
+            margin: auto;
+
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 25px;
+            align-items: stretch;
+        }
+
+        /* MAIN CARD */
+        .card {
+            width: 100%;
+            min-width: 0;
+            background: white;
+            border-radius: 18px;
+            overflow: hidden;
+
+            box-shadow: 0 5px 20px rgba(0,0,0,0.10);
+            transition: all 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 14px 28px rgba(0,0,0,0.16);
+        }
+
+        /* TOP BANNER */
+        .card-top {
+            height: 150px;
+            padding: 20px;
+
+            background-image: radial-gradient(
+                rgba(255,255,255,0.30) 20%,
+                transparent 22%
+            );
+
+            background-size: 28px 28px;
+        }
+
+        .card-top h2 {
+            color: white;
+            font-size: 23px;
+            font-weight: 800;
+        }
+
+        /* DIFFERENT BANNER COLORS */
+        .blue .card-top {
+            background-color: #2548d8;
+        }
+
+        .orange .card-top {
+            background-color: #f5a623;
+        }
+
+        .green .card-top {
+            background-color: #16865b;
+        }
+
+        .purple .card-top {
+            background-color: #713bd1;
+        }
+
+        .red .card-top {
+            background-color: #d94343;
+        }
+
+        .navy .card-top {
+            background-color: #172554;
+        }
+
+        .sky .card-top {
+            background-color: #1685c9;
+        }
+
+        .dark .card-top {
+            background-color: #26345e;
+        }
+
+        .teal .card-top {
+            background-color: #0f827c;
+        }
+
+        .violet .card-top {
+            background-color: #6538bc;
+        }
+
+        .brown .card-top {
+            background-color: #92552e;
+        }
+
+        .pink .card-top {
+            background-color: #df4d9c;
+        }
+
+        /* CARD CONTENT */
+        .card-content {
+            padding: 25px;
+        }
+
+        .card-content h3 {
+            color: #101b45;
+            font-size: 26px;
+            font-weight: 750;
+            margin: 8px 0 14px;
+        }
+
+        .subject {
+            color: #687080;
+            font-size: 17px;
+            margin-bottom: 18px;
+        }
+
+        .description {
+            color: #263044;
+            font-size: 16px;
+            line-height: 1.7;
+            min-height: 85px;
+        }
+
+        /* HTML AND CSS TAGS */
+        .tags {
+            display: flex;
+            gap: 12px;
+            margin: 22px 0;
+        }
+
+        .tags span {
+            background: #eeeeff;
+            color: #3434bd;
+
+            padding: 9px 17px;
+            border-radius: 25px;
+
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        /* VIEW BUTTON */
+        /* .card-content a {
+            display: block;
+            width: 100%;
+
+            text-align: center;
+            background: #5141df;
+            color: white;
+
+            padding: 14px;
+            border-radius: 9px;
+
+            text-decoration: none;
+            font-size: 15px;
+            font-weight: bold;
+
+            transition: 0.3s;
+        }
+
+        .card-content a:hover {
+            background: #3023a8;
+            box-shadow: 0 6px 15px rgba(48,38,168,0.35);
+        } */
+         .cards .card-content a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 14px 20px;
+    background: #5c3828;
+    color: #fff5e8;
+    border: 2px solid #4b241c;
+    border-radius: 8px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.35s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.cards .card-content a:hover {
+    background: transparent;
+    color: #4b241c;
+    border-color: #4b241c;
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(75, 36, 28, 0.25);
+    letter-spacing: 1px;
+}
+
+
+        /* FOOTER */
+        footer {
+            margin-top: 50px;
+            background: #101b45;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+        }
+
+        footer h3 {
+            font-size: 22px;
+            margin-bottom: 8px;
+        }
+
+        footer p {
+            margin-top: 8px;
+            color: #d6dcf5;
+        }
+
+        /* SOCIAL ICONS */
+        .social-icons {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            margin: 22px 0;
+        }
+
+        .social-icons a {
+            color: white;
+            font-size: 27px;
+            transition: 0.3s;
+        }
+
+        .social-icons a:hover {
+            color: #a5b4fc;
+            transform: translateY(-6px);
+        }
+        /* TAG DESIGN */
+.tags {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 22px 0;
+}
+
+.tags span {
+    padding: 9px 20px;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    border-radius: 50px;
+    transition: 0.3s;
+}
+
+/* HTML BLUE */
+.tags span:first-child {
+    background: linear-gradient(135deg, #2563eb, #60a5fa);
+    color: white;
+    /* border: 1px solid #2563eb; */
+}
+
+/* CSS ORANGE */
+.tags span:last-child {
+    background: linear-gradient(135deg, #f97316, #fbbf24);
+    color: white;
+    /* border: 1px solid #f97316; */
+}
+
+.tags span:hover {
+    transform: translateY(-4px);
+}
+
+        /* RESPONSIVE DESIGN */
+        @media (max-width: 1000px) {
+            .cards {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+
+        @media (max-width: 650px) {
+
+            header h1 {
+                font-size: 27px;
+            }
+
+            .heading {
+                font-size: 27px;
+            }
+
+            .cards {
+                width: 92%;
+                grid-template-columns: 1fr;
+                gap: 22px;
+            }
+
+            .card-top {
+                height: 125px;
+            }
+
+            .card-content {
+                padding: 22px;
+            }
+
+            .back-btn {
+                top: 10px;
+                left: 10px;
+                padding: 7px 14px 7px 8px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    
+   <a href="javascript:history.back()" class="back-btn">
+    <span class="back-icon">
+        <i class="fa-solid fa-arrow-left"></i>
+    </span>
+    <span>Go Back</span>
+</a>
+    <!-- HEADER -->
+    <header>
+        <h1>SUNIL <span>FULWARIYA</span></h1>
+        <p>MY WEB DESIGN WORK</p>
+    </header>
+
+    <!-- PAGE TITLE -->
+    <h2 class="heading">My Assignments</h2>
+    <p class="subheading">HTML & CSS Projects | BCA Student</p>
+
+    <!-- ALL ASSIGNMENT CARDS -->
+    <div class="cards">
+
+        <!-- 01 BACKGROUND IMAGE -->
+        <div class="card blue">
+            <div class="card-top"><h2>01</h2></div>
+
+            <div class="card-content">
+                <h3>Background Image</h3>
+                <p class="subject">Web Programming</p>
+
+                <p class="description">
+                    Learn how to add background images to a webpage
+                    using HTML and CSS with different properties.
+                </p>
+
+                <div class="tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                </div>
+
+                <a href="assignment/SUNIL ASSIGNMENT-1/index.html">
+                    View Assignment
+                </a>
+            </div>
+        </div>
+
+        <!-- 02 NEWS PAGE -->
+        <div class="card orange">
+            <div class="card-top"><h2>02</h2></div>
+
+            <div class="card-content">
+                <h3>News Page</h3>
+                <p class="subject">Web Programming</p>
+
+                <p class="description">
+                    A news webpage layout displaying news headlines,
+                    articles and information.
+                </p>
+
+                <div class="tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                </div>
+
+                <a href="assignment/SUNIL ASSIGNMENT-2/index.html">
+                    View Assignment
+                </a>
+            </div>
+        </div>
+
+        <!-- 03 FLEX BOX -->
+        <div class="card green">
+            <div class="card-top"><h2>03</h2></div>
+
+            <div class="card-content">
+                <h3>Flex Box</h3>
+                <p class="subject">Web Programming</p>
+
+                <p class="description">
+                    Understand CSS Flexbox and create flexible layouts
+                    with proper alignment and spacing.
+                </p>
+
+                <div class="tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                </div>
+
+                <a href="assignment/SUNIL ASSIGNMENT-3/index.html">
+                    View Assignment
+                </a>
+            </div>
+        </div>
+
+        <!-- 04 GALLERY -->
+        <div class="card purple">
+            <div class="card-top"><h2>04</h2></div>
+
+            <div class="card-content">
+                <h3>Dynamic Gallery</h3>
+                <p class="subject">Web Programming</p>
+
+                <p class="description">
+                    Create an attractive image gallery using CSS layout,
+                    borders and hover effects.
+                </p>
+
+                <div class="tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                </div>
+
+                <a href="assignment/SUNIL ASSIGNMENT-4/index.html">
+                    View Assignment
+                </a>
+            </div>
+        </div>
+
+        <!-- 05 PROFILE -->
+        <div class="card red">
+            <div class="card-top"><h2>05</h2></div>
+
+            <div class="card-content">
+                <h3>Profile UI/UX</h3>
+                <p class="subject">Web Programming</p>
+
+                <p class="description">
+                    Design a profile interface with a clean layout,
+                    personal details and styling.
+                </p>
+
+                <div class="tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                </div>
+
+                <a href="assignment/SUNIL ASSIGNMENT-5/index.html">
+                    View Assignment
+                </a>
+            </div>
+        </div>
+
+        <!-- 06 NAVIGATION BAR -->
+        <div class="card navy">
+            <div class="card-top"><h2>06</h2></div>
+
+            <div class="card-content">
+                <h3>Navigation Bar</h3>
+                <p class="subject">Web Programming</p>
+
+                <p class="description">
+                    Create a navigation bar with links,
+                    styling and hover effects.
+                </p>
+
+                <div class="tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                </div>
+
+                <a href="assignment/SUNIL ASSIGNMENT-6/index.html">
+                    View Assignment
+                </a>
+            </div>
+        </div>
+
+        <!-- 07 IFRAME -->
+        <div class="card sky">
+            <div class="card-top"><h2>07</h2></div>
+
+            <div class="card-content">
+                <h3>Iframe</h3>
+                <p class="subject">Web Programming</p>
+
+                <p class="description">
+                    Embed another webpage or external content inside
+                    a page using the HTML iframe element.
+                </p>
+
+                <div class="tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                </div>
+
+                <a href="assignment/SUNIL ASSIGNMENT-7/index.html">
+                    View Assignment
+                </a>
+            </div>
+        </div>
+
+        <!-- 08 HTML TABLE -->
+        <div class="card dark">
+            <div class="card-top"><h2>08</h2></div>
+
+            <div class="card-content">
+                <h3>HTML Table</h3>
+                <p class="subject">Web Programming</p>
+
+                <p class="description">
+                    Create HTML tables with rows, columns, headers,
+                    borders and proper spacing.
+                </p>
+
+                <div class="tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                </div>
+
+                <a href="assignment/SUNIL ASSIGNMENT-8/index.html">
+                    View Assignment
+                </a>
+            </div>
+        </div>
+
+        <!-- 09 BOX MODEL -->
+        <div class="card blue">
+            <div class="card-top"><h2>09</h2></div>
+
+            <div class="card-content">
+                <h3>Box Model</h3>
+                <p class="subject">Web Programming</p>
+
+                <p class="description">
+                    Understand the CSS box model with content,
+                    padding, border and margin.
+                </p>
+
+                <div class="tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                </div>
+
+                <a href="assignment/SUNIL ASSIGNMENT-9/index.html">
+                    View Assignment
+                </a>
+            </div>
+        </div>
+
+        <!-- 10 LOGIN SIGNUP -->
+        <div class="card teal">
+            <div class="card-top"><h2>10</h2></div>
+
+            <div class="card-content">
+                <h3>Login / Signup</h3>
+                <p class="subject">Web Programming</p>
+
+                <p class="description">
+                    Design login and signup forms with input fields,
+                    buttons and CSS styling.
+                </p>
+
+                <div class="tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                </div>
+
+                <a href="assignment/SUNIL ASSIGNMENT-10/index.html">
+                    View Assignment
+                </a>
+            </div>
+        </div>
+
+        <!-- 11 ANIMATION -->
+        <div class="card violet">
+            <div class="card-top"><h2>11</h2></div>
+
+            <div class="card-content">
+                <h3>CSS Animation</h3>
+                <p class="subject">Web Programming</p>
+
+                <p class="description">
+                    Create attractive animations using CSS transitions,
+                    keyframes and effects.
+                </p>
+
+                <div class="tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                </div>
+
+                <a href="assignment/SUNIL ASSIGNMENT-11/index.html">
+                    View Assignment
+                </a>
+            </div>
+        </div>
+
+        <!-- 12 PUSHKAR -->
+        <div class="card brown">
+            <div class="card-top"><h2>12</h2></div>
+
+            <div class="card-content">
+                <h3>Pushkar Website</h3>
+                <p class="subject">Web Programming</p>
+
+                <p class="description">
+                    Explore Pushkar tourism, famous places,
+                    culture, heritage and festivals.
+                </p>
+
+                <div class="tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                </div>
+
+                <a href="assignment/SUNIL ASSIGNMENT-12/index.html">
+                    View Assignment
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <h3>SUNIL PORTFOLIO</h3>
+
+        <p>Created with HTML & CSS</p>
+
+        <div class="social-icons">
+
+            <a href="https://www.linkedin.com/in/sunil-fulwariya/"
+               target="_blank">
+                <i class="fa-brands fa-linkedin"></i>
+            </a>
+
+            <a href="https://github.com/sunilfulwariya078"
+               target="_blank">
+                <i class="fa-brands fa-github"></i>
+            </a>
+
+            <a href="https://www.instagram.com/"
+               target="_blank">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+
+        </div>
+
+        <p>© 2026 Sunil Portfolio | All Rights Reserved</p>
+
+    </footer>
+
+</body>
+</html>

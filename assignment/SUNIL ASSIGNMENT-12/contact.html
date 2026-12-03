@@ -1,0 +1,176 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pushkar Fair - Contact</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+.contact-section {
+    height: 100vh;
+    min-height: 580px;
+    width: 100%;
+    background: #F4E1CB;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    padding: 25px 15px;
+}
+
+/* Contact Box */
+.contact-box {
+    width: 100%;
+    max-width: 625px;
+    padding: 40px 35px;
+    background: #FFF8ED;
+    border: 2px solid #D5B58A;
+    border-radius: 22px;
+    position: relative;
+    z-index: 2;
+    box-shadow: 0 10px 25px rgba(84,43,32,0.15);
+}
+
+/* Heading */
+.contact-box h1 {
+    text-align: center;
+    color: #542B20;
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.line {
+    width: 100px;
+    height: 5px;
+    background: #A85D3D;
+    border-radius: 10px;
+    margin: 0 auto 25px;
+}
+
+/* Input Fields */
+.contact-box input,
+.contact-box textarea {
+    width: 100%;
+    padding: 17px 22px;
+    margin-bottom: 18px;
+    border: 1px solid #D5B58A;
+    border-radius: 15px;
+    background: #FDF5E9;
+    color: #542B20;
+    font-size: 17px;
+    outline: none;
+}
+
+.contact-box input::placeholder,
+.contact-box textarea::placeholder {
+    color: #987866;
+}
+
+.contact-box input:focus,
+.contact-box textarea:focus {
+    border: 2px solid #A85D3D;
+}
+
+/* Message Box */
+.contact-box textarea {
+    height: 165px;
+    resize: none;
+}
+
+/* Send Button */
+.contact-box button {
+    width: 100%;
+    padding: 16px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(90deg, #542B20, #A85D3D);
+    color: #FFF8ED;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-box button:hover {
+    background: #D69A70;
+    color: #542B20;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(84,43,32,0.2);
+}
+
+/* Background Text */
+.background-text {
+    position: absolute;
+    font-size: 65px;
+    font-weight: bold;
+    color: rgba(84,43,32,0.07);
+    z-index: 1;
+    pointer-events: none;
+}
+
+/* Responsive */
+@media(max-width: 600px) {
+    .contact-box {
+        padding: 30px 20px;
+    }
+
+    .contact-box h1 {
+        font-size: 32px;
+    }
+
+    .background-text {
+        font-size: 38px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<section class="contact-section">
+
+    <div class="contact-box">
+
+        <h1>Contact Us</h1>
+
+        <div class="line"></div>
+
+        <form action="#" method="post">
+
+            <input type="text"
+                   placeholder="Your Name"
+                   required>
+
+            <input type="email"
+                   placeholder="Your Email"
+                   required>
+
+            <textarea
+                placeholder="Your Message"
+                required></textarea>
+
+            <button type="submit">Send</button>
+
+        </form>
+
+    </div>
+
+    <h2 class="background-text">Pushkar Fair</h2>
+
+</section>
+
+</body>
+</html>
