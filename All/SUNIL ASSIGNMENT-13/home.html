@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alex Tepito</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+   <a href="javascript:history.back()" class="back-btn">
+    <span class="back-icon">
+        <i class="fa-solid fa-arrow-left"></i>
+    </span>
+    <span>Go Back</span>
+    </a>
+    <style>
+          .back-btn {
+    position: fixed;
+    top: 20px;
+    left: 25px;
+    z-index: 999999;
+
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 5px 12px 5px 5px;
+
+    color: #3b2418;
+    background: #ffffff;
+    border: 1px solid #e5d2bd;
+    border-radius: 40px;
+
+    font-family: Georgia, serif;
+    font-size: 15px;
+    font-weight: bold;
+    font-style: normal;
+    text-decoration: none;
+
+    box-shadow: 0 4px 12px rgba(59,36,24,0.12);
+    transition: 0.3s ease;
+}
+
+.back-icon {
+    width: 38px;
+    height: 38px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #c49a6c;
+    color: #3b2418;
+    border-radius: 50%;
+
+    transition: 0.3s ease;
+}
+
+.back-btn:hover {
+    background: #3b2418;
+    color: white;
+    transform: translateX(-3px);
+}
+
+.back-btn:hover .back-icon {
+    background: #fff5e8;
+}
+        .hero{
+            height: 90vh;
+            /* background: beige; */
+            display: flex;
+            align-items: center;justify-content: space-evenly;
+            /* margin: 10px; */
+        }
+        .hl{
+            height: 80%;
+            width: 30%;
+            /* border: 1px solid black; */
+            /* background: black; */
+            display: flex;align-items: center;justify-content: center;
+            /* padding: 60px 80px 0 0; */
+        }
+        .hr{
+            height:80%;
+            width: 45%;
+            /* background: brown; */
+            /* padding: 50px 0 0 0; */
+        }
+        .hl>img{
+            height: 110%;
+            width: 90%;
+            /* border: 1px solid black; */
+            /* border-radius: 20px; */
+        }
+        .uprr{
+            height: 7%;
+            /* border: 1px solid black; */
+            display: flex;
+            gap: 25px;
+            font-family: initial;
+            font-style: italic;
+            font-size: 20px;
+        }
+        .linee{
+            width: 90%;
+            border-top: 2px solid grey;
+        }
+        .niche{
+            width: 90%;
+            font-size: clamp(20px ,4vw,50px);
+            /* border: 1px solid black; */
+        }
+        .niche b{
+            font-weight: 600;
+        }
+        .recent{
+            height: 100vh;
+        }
+        .recent h2{
+            font-weight: 500;
+            text-align: center;
+            padding: 60px 0 0 0;
+            font-family: initial;
+            font-style: italic;
+        }
+        .boxx{
+            height: 90%;
+            /* background: black; */
+            display: flex;align-items: center;justify-content: space-evenly;
+        }
+        .l,.r{
+            height: 70%;width: 45%;
+            background: white;
+            
+        }
+    </style>
+</head>
+<body>
+   
+    <header>
+        <a href="home.html">
+            <h1>Alex Tepito</h1>
+        </a>
+        <nav>
+            <a href="about.html">About</a><a href="contact.html">Contact</a><a href="" onclick="alert('Link Add hii nhiiiii h')"><i class="fab fa-instagram"></i></a>
+        </nav>
+    </header>
+    <div class="hero">
+        <div class="hl">
+            <img src="img/hero.png" alt="hero avatar">
+        </div>
+        <div class="hr">
+            <div class="uprr">
+                <p>Hello,</p>
+                <div class="linee"></div>
+            </div>
+            <div class="niche">
+                <p>I'm a <i>photographer</i> based out of <b>Los Angeles, <br> CA.</b> I'm lucky to travel <br>the world, <br> documenting this <br><i>beautiful</i> <b>planet</b> of ours </p>&dArr;
+            </div>
+        </div>
+    </div>
+    <section class="recent">
+        <h2><big>R</big><small>ECENT WORK</small></h2>
+        <div class="boxx">
+            <div class="l">
+                <img src="img/Large+JPG-landing-full-topleft-01.webp" alt="">
+            </div>
+            <div class="r">
+                <img src="img/EmptyName-37.webp" alt="">
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div class="left">
+            <h2>Alex Tepito</h2>
+            <p class="p">My entertaining and infrequent newsletter is full of stories, photography tips and images that don’t make it to the blog.</p>
+            <p>Made with <em style="text-decoration: underline;">Squarespace</em></p>
+        </div>
+        <div class="right">
+            <input type="email" name="" id="" placeholder="Email Address" required>
+            <button type="submit" onclick="alert('Yeh Button Kaaam Ni Kregaa 💔 ')">Subscribe</button>
+        </div>
+    </footer>
+</body>
+</html>

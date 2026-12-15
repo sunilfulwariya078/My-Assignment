@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <a href="javascript:history.back()" class="back-btn">
+    <span class="back-icon">
+        <i class="fa-solid fa-arrow-left"></i>
+    </span>
+    <span>Go Back</span>
+    </a>
+    <style>
+    .back-btn {
+    position: fixed;
+    top: 20px;
+    left: 25px;
+    z-index: 999999;
+
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 5px 12px 5px 5px;
+
+    color: #3b2418;
+    background: #ffffff;
+    border: 1px solid #e5d2bd;
+    border-radius: 40px;
+
+    font-family: Georgia, serif;
+    font-size: 15px;
+    font-weight: bold;
+    font-style: normal;
+    text-decoration: none;
+
+    box-shadow: 0 4px 12px rgba(59,36,24,0.12);
+    transition: 0.3s ease;
+}
+
+.back-icon {
+    width: 38px;
+    height: 38px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #c49a6c;
+    color: #3b2418;
+    border-radius: 50%;
+
+    transition: 0.3s ease;
+}
+
+.back-btn:hover {
+    background: #3b2418;
+    color: white;
+    transform: translateX(-3px);
+}
+
+.back-btn:hover .back-icon {
+    background: #fff5e8;
+}
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        .title{
+            height: 10vh;
+            text-align: center;
+            /* border: 1px solid black; */
+            /* margin: 1% 0 1% 0; */
+            line-height: 2.4;
+            font-size: 3rem;
+        }
+        .con{
+            height: 90vh;
+            /* border: 1px solid black; */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .box{
+            height: 80%;
+            width: 70%;
+            overflow: hidden;
+            display: flex;
+            box-shadow: 10px 10px 10px gray;
+            border-radius: 0 44px 44px 0;
+        }
+        .left,.center,.right{
+            height: 100%;
+            /* border: 1px solid black; */
+        }
+        .left{
+            height: 100%;
+            width: 2%;
+            background: navy;
+            border-radius: 99px;
+        }
+        .center{
+            height: 100%;
+            width: 63%;
+            background-color: whitesmoke;
+            color: navy;
+            display: flex;
+            align-items: center;
+            padding: clamp(16px, 2vw, 40px);
+        }
+        .right{
+            height: 100%;
+            width: 35%;
+            background: whitesmoke;
+        }
+        .center h1{
+            font-size: clamp(2rem, 7.8vw, 8rem);
+            line-height: 1.1;
+        }
+        .top{
+            height: 30%;
+            background: navy;
+            border-radius: 30px 30px 0 0;
+            position: relative;
+        }
+         .bottom{
+            height: 70%;
+            background: #fff;
+            /* padding: calc(clamp(90px, 2vw, 20px) / 2 + 1rem) 1rem 1.5rem; */
+            padding: 60px 40px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 0.5rem;
+            text-align: center;
+            line-height: 1.3;
+        }
+         .top-in{
+            border-top-left-radius: 20px;
+            border-top-right-radius: 20px ;
+            height: 90%;
+            background-color: navy;
+            /* background: linear-gradient(red); */
+         }
+         .circle{
+            width: clamp(90px, 9vw, 120px);
+            min-height: 80px;
+            aspect-ratio: 1 / 1;
+            border-radius: 50%;
+            transform: translate(-50%, 50%);
+            border: 5px solid navy;
+            position: absolute;
+            left: 50%;
+            bottom: 5%;
+        }
+        img{
+            display: block;
+            height: 100%;
+            width: 100%;
+            object-fit: cover;
+            border: 5px solid white;
+            border-radius: 50%;
+        }
+         .bottom>h1{
+            text-align: center;
+         }
+          button{
+            padding: 10px;
+            border: none;
+            border-radius: 99px;
+            background: navy;
+            color: azure;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: 0.2s;
+            /* margin-top: 1rem; */
+        }
+         .button1{
+            border-radius: 20px;
+            height: 50%;
+            width: 40%;
+            background-color: navy;
+            text-align: center;
+            color: white;
+            line-height: 30px;
+         }
+        .icon{
+            width: 100%;
+            display: flex;
+            /* flex-wrap: wrap; */
+            justify-content: space-evenly;
+            align-items: center;
+            gap: 0.6rem;
+            margin: 1rem 0;
+        }
+         .fa-facebook{
+            color: blue;
+         }
+         .fa-instagram{
+            background: linear-gradient(purple, red,yellow,orange);
+            color: transparent;
+            background-clip: text;
+         }
+         .fa-github{
+            color: violet;
+         }
+         .fa-linkedin{
+            color: blue;
+         }
+         .fa-behance{
+            color: green ;
+         }
+         .fa-comment{
+            /* color: rgb(158, 224, 158 0.50) ; */
+         }
+          .fa-heart{
+            color: red ;
+         }
+          .fa-share{
+            color: silver ;
+         }
+         .center h1{
+            font-size: clamp(2rem, 7.8vw, 8rem);
+            line-height: 1.1;
+        }
+        .btn{
+            width: 90%;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 6%;
+        }
+        .last{
+            width: 100%;
+            /* margin-top: auto; */
+            padding-top: 2rem;
+            display: flex;
+            /* flex-wrap: wrap; */
+            justify-content: space-evenly;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.95rem;
+        }
+        .last span{
+            display: flex;
+            align-items: center;
+            gap: 0.35rem;
+        }
+    </style>
+</head>
+<body>
+    <h1 class="title">UI/UX CARD</h1>
+    <div class="con">
+        <div class="box">
+            <div class="left"></div>
+            <div class="center"><h1>Profile Card UI UX Design</h1></div>
+            <div class="right">
+                <div class="top">
+                <div class="top-in">
+                    <div class="circle">
+                        <img src="image4.png" alt="">
+                    </div>
+                </div>
+                </div>
+                <div class="bottom">
+                    <h2>Website Developer</h2>
+                    <h3>Dezyne Ecole College</h3>
+                    <h4>BCA 1<sup>st</sup> Year</h4>
+                    <div class="icon">
+                        <i class="fa fa-brands fa-facebook fa-2x"></i>
+                        <i class="fa fa-brands fa-instagram fa-2x"></i>
+                        <i class="fa fa-brands fa-github fa-2x"></i>
+                        <i class="fa fa-brands fa-linkedin fa-2x"></i>
+                        <i class="fa fa-brands fa-behance fa-2x"></i>    
+                    </div>
+                        <div class="btn">
+                            <button>Subscribe</button>
+                            <button>Message</button>
+                        </div>
+                    <div class="last">
+                        <span><i class="fa fa-Solid  fa-heart fa-2x"></i>60.4k</span>
+                        <span><i class="fa fa-Solid fa-comment fa-2x"></i>20k</span>
+                        <span><i class="fa fa-Solid fa-share fa-2x"></i>12.6k</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

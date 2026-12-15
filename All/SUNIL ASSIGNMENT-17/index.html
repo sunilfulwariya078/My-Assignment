@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link rel="stylesheet"href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    
+   <a href="javascript:history.back()" class="back-btn">
+    <span class="back-icon">
+        <i class="fa-solid fa-arrow-left"></i>
+    </span>
+    <span>Go Back</span>
+    </a>
+    <style>
+        .back-btn {
+    position: fixed;
+    top: 20px;
+    left: 25px;
+    z-index: 999999;
+
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 5px 12px 5px 5px;
+
+    color: #3b2418;
+    background: #ffffff;
+    border: 1px solid #e5d2bd;
+    border-radius: 40px;
+
+    font-family: Georgia, serif;
+    font-size: 15px;
+    font-weight: bold;
+    font-style: normal;
+    text-decoration: none;
+
+    box-shadow: 0 4px 12px rgba(59,36,24,0.12);
+    transition: 0.3s ease;
+}
+
+.back-icon {
+    width: 38px;
+    height: 38px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #c49a6c;
+    color: #3b2418;
+    border-radius: 50%;
+
+    transition: 0.3s ease;
+}
+
+.back-btn:hover {
+    background: #3b2418;
+    color: white;
+    transform: translateX(-3px);
+}
+
+.back-btn:hover .back-icon {
+    background: #fff5e8;
+}
+
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        body {
+            overflow: hidden;
+            height: 100vh;
+            background: linear-gradient(-45deg,#667eea,#764ba2,#f093fb,#4facfe);
+            background-size: 500% 500%;
+            animation: move 12s linear infinite;
+            color: rgba(255, 255, 255, 0.768);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        body::before{
+            content: "";
+            height: 300px;
+            width: 300px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.768);
+            position: absolute;
+            top: -10%;
+            left: -5%;
+            opacity: 60%;
+        }
+        body::after{
+            content: "";
+            height: 300px;
+            width: 300px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.768);
+            position: absolute;
+            bottom: -10%;
+            right: -7%;
+            opacity: 60%;
+        }
+
+        @keyframes move {
+            0%{
+                background-position: 0% 50%;
+            }
+            50%{
+                background-position: 100% 100%;
+            }
+            100%{
+                background-position: 0% 50%;
+            }
+        }
+      
+        .box{
+            height: 80%;
+            /* width: 30%; */
+            /* border: 1px solid black; */
+            border-radius: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            flex-direction: column;
+        }
+        .annual{
+            text-transform: uppercase;
+            font-size: 20px;
+            font-weight: 700;
+            letter-spacing: 7px;
+           
+        }
+        h1{
+            font-size: 6rem;
+            font-weight: 1000;
+            /* color: transparent; */
+            color: #58149C;
+            background: linear-gradient(90deg, #7B2CBF, #C77DFF, #5A189A);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            /* background: linear-gradient(-45deg,#666f98,#725d86,#f093fb,#637382); */
+            /* background: white; */
+            /* background: linear-gradient(135deg,#A16BB8,#8954A8,#70458F); */
+            font-weight: 1000;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-clip: text;
+            
+        }
+        .tittle{
+            font-size: 1.5rem;
+            padding: 15px;
+        }
+        .time{
+            height: 20%;
+            width: 100%;
+            /* border: 1px solid black; */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 55px;
+            margin: 45px 0;
+        }
+        .timer{
+            height: 100%;
+            width: 20%;
+            /* background: rgba(255, 255, 255, 0.768);
+            color: slategrey; */
+            border: 1px solid rgba(255, 255, 255, 0.26);
+            background: rgba(255, 255, 255, 0.256);
+            box-shadow: 0 5px 25px rgba(0, 0, 0, 0.358);
+            font-size: 1.3rem;
+            text-transform: uppercase;
+            margin: 5px;
+            gap: 5px;
+            /* border: 1px solid lightgray; */
+            border-radius: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+
+        }
+        .timer p{
+            font-size: 1rem;
+        }
+        .venue{
+            gap: 30px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            align-items: center;
+            /* border: 1px solid black; */
+            line-height: 1.5; 
+        }
+        .place{
+            /* background-color: white; */
+            background: rgba(255, 255, 255, 0.256);
+            box-shadow: 0 5px 25px rgba(0, 0, 0, 0.358);
+            padding: 5px 10px;
+            color: rgb(136, 74, 195);
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            border-radius: 30px;
+        }
+        .place:hover{
+            background: none;
+            
+            background: rgba(179, 156, 198, 0.382);
+            color: white;
+            box-shadow: 0 5px 25px rgba(0, 0, 0, 0.258);
+        }
+        .timer:hover{
+         background: none;
+            
+            background: rgba(126, 77, 166, 0.382);
+            color: white;
+            box-shadow: 0 5px 25px rgba(0, 0, 0, 0.258);
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <p class="annual">ANNUAL EVENT</p>
+        <h1>Tech Fest 2026</h1>
+        <p class="tittle">Coding, Design & Creativity</p>
+        <div class="time">
+            <div class="timer">
+                <h2>12</h2>
+                <p>DAYS</p>
+            </div>
+            <div class="timer">
+                <h2>08</h2>
+                <p>HOURS</p>
+            </div>
+            <div class="timer">
+                <h2>45</h2>
+                <p>MINUTES</p>
+            </div>
+        </div>
+        <div class="venue">
+            <div class="place">
+                <h2>15 DEC 2026</h2>
+            </div>
+            <div class="place">
+                <h2>10:00 AM</h2>
+            </div>
+            <div class="place">
+                <h2>Main Auditorium</h2>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

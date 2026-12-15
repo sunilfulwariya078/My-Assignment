@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Business Card</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <a href="javascript:history.back()" class="back-btn">
+    <span class="back-icon">
+        <i class="fa-solid fa-arrow-left"></i>
+    </span>
+    <span>Go Back</span>
+    </a>
+    <style>
+         .back-btn {
+    position: fixed;
+    top: 20px;
+    left: 25px;
+    z-index: 999999;
+
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 5px 12px 5px 5px;
+
+    color: #3b2418;
+    background: #ffffff;
+    border: 1px solid #e5d2bd;
+    border-radius: 40px;
+
+    font-family: Georgia, serif;
+    font-size: 15px;
+    font-weight: bold;
+    font-style: normal;
+    text-decoration: none;
+
+    box-shadow: 0 4px 12px rgba(59,36,24,0.12);
+    transition: 0.3s ease;
+}
+
+.back-icon {
+    width: 38px;
+    height: 38px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #c49a6c;
+    color: #3b2418;
+    border-radius: 50%;
+
+    transition: 0.3s ease;
+}
+
+.back-btn:hover {
+    background: #3b2418;
+    color: white;
+    transform: translateX(-3px);
+}
+
+.back-btn:hover .back-icon {
+    background: #fff5e8;
+}
+
+
+        *{
+            margin: 0;padding: 0;box-sizing: border-box;
+            
+            /* font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; */
+        }
+        body{
+        }
+        .con{
+            height: 100vh;
+            background: radial-gradient(white,lightgrey);
+            display: grid;
+            place-items: center;
+        }
+        .box{
+            height: 550px;
+            width:50%;
+            max-width: 500px;
+            min-width: 320px;
+            background: linear-gradient(135deg,blue,cyan);
+            border-radius:30px;
+            /* overflow: hidden; */
+            padding: 5px;
+            display: flex;align-items: center;justify-content: center;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.338);
+        }
+        .inner{
+            height: 100%;width: 100%;
+            border: 1px solid rgba(128, 128, 128, 0.146);
+            /* background: rgba(255, 255, 255, 0.400); */
+            background: white;
+            /* background: linear-gradient(-45deg,white,); */
+            border-radius: 26px;
+            position: relative;
+            overflow: hidden;
+            display: flex;align-items: center;justify-content: center;flex-direction: column;gap: 20px;
+            place-items: center;
+        }
+        .inner::before{
+            content: "";
+            position: absolute;
+            top: -70%;
+            left: -70%;
+            rotate: 25deg;
+            transform: translateX(-50%);
+            height: 200%;
+            width: 50%;
+            pointer-events: none;
+            background: linear-gradient(90deg,transparent,white,transparent);
+            transition: 2s ;
+        }
+        .inner:hover::before{
+            transform: translateX(550%) rotate(25deg);
+        }
+        .b{
+            height: 200px; width: 200px;
+            background: rgba(255, 255, 255, 0.468);
+            border-radius: 30px;
+        }
+         /* .inner::after{
+            content: "huu";
+            position: absolute;
+            color: white;
+            height: 100%;width: 100%;
+            background: linear-gradient(grey);
+            background-size: 400% 400%;
+         } */
+         .circle{
+            width: 120px;
+            display: flex;align-items: center;justify-content: center;
+            color: white;
+            font-family: ;
+            background: linear-gradient(135deg,blue,cyan);
+            aspect-ratio: 1/1;
+            border-radius: 50%;
+            font-size: clamp(1rem,5vw,1.8rem);
+         }
+         .circle h1{
+            font-family: 'Times New Roman', Times, serif;
+         }
+         .icons{
+            /* border: 1px solid black; */
+            /* width: 100px; */
+            display: flex;
+            align-items: center;justify-content: space-around;
+            ff
+            gap: 20px;
+            padding: 10px;
+            margin: 20px;
+         }
+         .button{
+            height: 80px;
+            width: 100px;
+            display: flex;align-items: center;justify-content: center;flex-direction: column;
+            /* box-shadow:  0 5px 10px rgba(0, 0, 0, 0.317); */
+            /* border: 1px solid rgba(128, 128, 128, 0.251); */
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+            gap: 20px;
+            background: rgba(211, 211, 211, 0.255);
+            margin: 10px;
+            /* background: rgba(211, 211, 211, 0.45); */
+            border-radius: 20px;
+            color: black;
+            transition: .5s;
+         }
+         .mee{
+            text-align: center;
+            line-height: 1.5;
+         }
+         h2{
+            font-size: xx-large;
+            font-weight: 700;
+            font-family:  'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+         }
+         .p{
+            color: blueviolet;   
+            font-weight: 700;
+            font-size: 1.0rem;
+            font-family: 'Times New Roman', Times, serif;
+            letter-spacing: 2px;
+         }
+         .i{
+            color: blueviolet;
+         }
+         .button:hover .i{
+           color: white;
+         }
+         .button:hover{
+           background: blueviolet;
+           color: white;
+           translate:0 -10px;
+         }
+         a{
+            text-decoration: none;
+         }
+         .loc{
+            text-align: center;
+         }
+         @media (max-width:520px) {
+            .icons{
+                /* border: 1px solid black; */
+                width: 90%;
+            }
+         }
+    </style>
+</head>
+<body>
+   
+    <div class="con">
+        <div class="box">
+            <div class="inner">
+                <div class="circle"><h1>SF</h1></div>
+                <div class="mee">
+                    <h2>Sunil Fulwariya</h2>
+                <p class="p">WEB DEVELOPER</p>
+                </div>
+                <div class="icons">
+                    <a href="tel:+919351598446" class="button"><i class="i fas fa-phone fa-x "></i>Call</a>
+                    <a href="mailto:xyz@sunil.com" class="button"><i class="i fas fa-envelope fa-x"></i>Mail</a>
+                    <a href="wa.me/+919351598446" class="button"><i class="i fab fa-whatsapp fa-    x"></i>Whatsapp</a> 
+                </div>
+                <div class="loc">
+                    <p>Ajmer, Rajasthan, India</p>
+                    <p>www.sunilfulwariya.dev</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pasta Recipe</title>
+    <link rel="stylesheet"href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <a href="javascript:history.back()" class="back-btn">
+    <span class="back-icon">
+        <i class="fa-solid fa-arrow-left"></i>
+    </span>
+    <span>Go Back</span>
+    </a>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+        }
+        .con{
+            min-height: 100vh;
+            padding: 20px 0;
+            background: rgba(255, 239, 169, 0.151);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .box
+        {
+            min-width: 350px;
+            /* width: 300px; */
+            /* border: 1px solid black; */
+            box-shadow: 0 1px 15px rgba(0,0,0,.25);
+            border-radius: 30px;
+            overflow: hidden;
+            background-color: white;
+        }
+        .t{
+            height: 190px;
+
+        }
+        .menu{
+            padding: 22px 30px 6px 30px; 
+            /* border: 1px solid black; */
+            /* display: flex;align-items: center;justify-content: center;flex-direction: column; */
+            line-height: 1.7;
+            /* border-bottom:2px dashed black; */
+        }
+        .menu p{
+            margin-bottom: 14px;
+        }
+        .tick{
+            padding: 0 30px 0 30px;
+            line-height: 2.7;
+            /* font-size: 20px; */
+        }
+        /* each ingredient is one row with a gray dashed line below it */
+        .item{
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            border-bottom: 1px dashed #b2bec3;
+        }
+        #c1:checked ~ .cut1,
+        #c2:checked ~ .cut2,
+        #c3:checked ~ .cut3,
+        #c4:checked ~ .cut4{
+            text-decoration: line-through;
+            color: #b2bec3;
+        }
+        label,input{
+            cursor: pointer;
+        }
+        .step{
+            padding: 22px 30px 28px 30px;
+            line-height: 1.5;
+        }
+        .step h4{
+            margin-bottom: 8px;
+        }
+        h4{
+            color: orangered;
+            text-transform: uppercase;
+        }
+        li{
+            margin-top: 5px;
+            line-height: 2.5;
+            list-style-type: none;
+            display: flex;
+            gap: 12px;
+        }
+        .num{
+            background: orangered;
+            display: flex;
+            height: 28px;
+            width: 28px;
+            flex-shrink: 0;
+            display: flex;align-items: center;justify-content: center;
+            /* padding: 0px 10px 0 10px; */
+            border-radius: 99px;
+            margin-top: 6px;
+            color: white;
+            font-weight: 700;
+        }
+        .min{
+            position: absolute;
+            top: 30px;
+            right: 580px;
+            color: white;
+            background: orangered;
+            font-family: serif;
+            padding: 5px;
+            font-weight: 500;
+            font-style: italic;
+            font-size: small;
+            border-radius: 10px 2px  10px;
+        }
+        input[type="checkbox"]{
+            accent-color: orangered;
+        }img{
+            height: 100%;
+            width: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        .back-btn {
+    position: fixed;
+    top: 20px;
+    left: 25px;
+    z-index: 999999;
+
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 5px 12px 5px 5px;
+
+    color: #3b2418;
+    background: #ffffff;
+    border: 1px solid #e5d2bd;
+    border-radius: 40px;
+
+    font-family: Georgia, serif;
+    font-size: 15px;
+    font-weight: bold;
+    font-style: normal;
+    text-decoration: none;
+
+    box-shadow: 0 4px 12px rgba(59,36,24,0.12);
+    transition: 0.3s ease;
+}
+
+.back-icon {
+    width: 38px;
+    height: 38px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #c49a6c;
+    color: #3b2418;
+    border-radius: 50%;
+
+    transition: 0.3s ease;
+}
+
+.back-btn:hover {
+    background: #3b2418;
+    color: white;
+    transform: translateX(-3px);
+}
+
+.back-btn:hover .back-icon {
+    background: #fff5e8;
+}
+    </style>
+</head>
+<body>
+    <div class="con">
+        <div class="box">
+            <div class="t"><img src="pasta-img.jpg" alt="pasta"></div>
+            <div class="min">25 MIN</div>
+            <div class="menu">
+            <h2>Vegetable Pasta</h2>
+            <p style="color: #6c757d;">Serves 2 · Easy</p>
+            <h4>Ingredients</h4>
+            </div>
+            <div class="tick">
+                <div class="item">
+                    <input type="checkbox" name="" id="c1">
+                    <span class="cut1"><label for="c1">200 g pasta</label></span>
+                </div>
+                <div class="item">
+                    <input type="checkbox" name="" id="c2">
+                    <span class="cut2"><label for="c2">1 cup chopped vegetables</label></span>
+                </div>
+                <div class="item">
+                    <input type="checkbox" name="" id="c3">
+                    <span class="cut3"><label for="c3">2 tbsp olive oil</label></span>
+                </div>
+                <div class="item">
+                    <input type="checkbox" name="" id="c4">
+                    <span class="cut4"><label for="c4">Salt &amp; pepper</label></span>
+                </div>
+            </div>
+            <div class="step">
+                <h4>STEPS</h4>
+                <ol>
+                    <li><span class="num">1</span>Boil pasta in salted water until tender</li>
+                    <li><span class="num">2</span>Saute vegetables in olive oil for 5 minutes</li>
+                    <li><span class="num">3</span>Toss everything together and season to taste</li>
+                </ol>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

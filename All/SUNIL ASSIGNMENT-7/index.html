@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sunil Assignments</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+<style>
+
+/* BASIC CSS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  font-family: Georgia, serif;
+   
+}
+
+/* BACK BUTTON */
+
+.back-btn {
+    position: fixed;
+    top: 20px;
+    left: 25px;
+    z-index: 999999;
+
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 5px 12px 5px 5px;
+
+    color: #3b2418;
+    background: #ffffff;
+    border: 1px solid #e5d2bd;
+    border-radius: 40px;
+
+    font-family: Georgia, serif;
+    font-size: 15px;
+    font-weight: bold;
+    font-style: normal;
+    text-decoration: none;
+
+    box-shadow: 0 4px 12px rgba(59,36,24,0.12);
+    transition: 0.3s ease;
+}
+
+.back-icon {
+    width: 38px;
+    height: 38px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #c49a6c;
+    color: #3b2418;
+    border-radius: 50%;
+
+    transition: 0.3s ease;
+}
+
+.back-btn:hover {
+    background: #3b2418;
+    color: white;
+    transform: translateX(-3px);
+}
+
+.back-btn:hover .back-icon {
+    background: #fff5e8;
+}
+
+/* HEADING */
+
+h1 {
+    height: 7vh;
+    text-align: center;
+    line-height: 7vh;
+    background: white;
+    color: black;
+}
+
+/* MAIN BOX */
+
+.box {
+    height: 93vh;
+    display: flex;
+    border: 1px solid black;
+}
+
+/* LEFT SIDEBAR */
+
+.left {
+    width: 20%;
+    height: 100%;
+    background: white;
+    border-right: 1px solid black;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+
+    padding: 5px 15px;
+    overflow-y: auto;
+    gap: 10px;
+}
+
+/* ASSIGNMENT BUTTON */
+
+.button {
+    min-height: 7%;
+    background: navy;
+    border-radius: 35px;
+    transition: 0.3s;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.button:hover {
+    background: #d6ae4b;
+    transform: scale(1.04);
+}
+
+/* ASSIGNMENT LINKS */
+
+.button a {
+    width: 100%;
+    height: 100%;
+    color: white;
+    font-size: 18px;
+    text-decoration: none;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.button:hover a {
+    color: black;
+}
+
+/* RIGHT SIDE */
+
+.right {
+    flex: 1;
+    min-width: 0;
+    height: 100%;
+    overflow: hidden;
+}
+
+/* IFRAME */
+
+iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* IMAGE */
+
+img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: fill;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .box {
+        flex-direction: column;
+    }
+
+    .left {
+        width: 100%;
+        height: 150px;
+        flex-direction: row;
+        overflow-x: auto;
+        overflow-y: hidden;
+    }
+
+    .button {
+        min-width: 130px;
+        height: 65px;
+    }
+
+    .right {
+        width: 100%;
+        flex: 1;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- BACK BUTTON OUTSIDE IFRAME -->
+
+<a href="javascript:history.back()" class="back-btn">
+    <span class="back-icon">
+        <i class="fa-solid fa-arrow-left"></i>
+    </span>
+    <span>Go Back</span>
+</a>
+
+<!-- HEADING -->
+
+<h1>I-Frame</h1>
+
+<!-- MAIN CONTAINER -->
+
+<div class="box">
+
+    <!-- LEFT SIDEBAR -->
+
+    <div class="left">
+
+        <div class="button">
+            <a href="SUNIL ASSIGNMENT-1/index.html" target="Sunil">Assignment-1</a>
+        </div>
+
+        <div class="button">
+            <a href="SUNIL ASSIGNMENT-2/index.html" target="Sunil">Assignment-2</a>
+        </div>
+
+        <div class="button">
+            <a href="SUNIL ASSIGNMENT-3/index.html" target="Sunil">Assignment-3</a>
+        </div>
+
+        <div class="button">
+            <a href="SUNIL ASSIGNMENT-4/index.html" target="Sunil">Assignment-4</a>
+        </div>
+
+        <div class="button">
+            <a href="SUNIL ASSIGNMENT-5/index.html" target="Sunil">Assignment-5</a>
+        </div>
+
+        <div class="button">
+            <a href="SUNIL ASSIGNMENT-6/index.html" target="Sunil">Assignment-6</a>
+        </div>
+
+        <div class="button">
+            <a href="index.html" target="Sunil">Assignment-7</a>
+        </div>
+
+        <div class="button">
+            <a href="SUNIL ASSIGNMENT-8/index.html" target="Sunil">Assignment-8</a>
+        </div>
+
+        <div class="button">
+            <a href="SUNIL ASSIGNMENT-9/index.html" target="Sunil">Assignment-9</a>
+        </div>
+
+        <div class="button">
+            <a href="SUNIL ASSIGNMENT-10/index.html" target="Sunil">Assignment-10</a>
+        </div>
+
+
+        <div class="button">
+            <a href="SUNIL ASSIGNMENT-11/index.html" target="Sunil">Assignment-11</a>
+        </div>
+
+         <div class="button">
+            <a href="SUNIL ASSIGNMENT-12/index.html" target="Sunil">Assignment-12</a>
+        </div>
+
+        
+    </div>
+
+    <!-- RIGHT SIDE IFRAME -->
+
+    <div class="right">
+
+        <iframe
+            src="html.png"
+            name="Sunil"
+            class="sunil1"
+            title="Sunil Assignments">
+        </iframe>
+
+    </div>
+
+</div>
+
+</body>
+</html>
