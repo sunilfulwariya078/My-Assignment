@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebLab</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <a href="javascript:history.back()" class="back-btn">
+    <span class="back-icon">
+        <i class="fa-solid fa-arrow-left"></i>
+    </span>
+    <span>Go Back</span>
+    </a>
+
+    <style>
+        .back-btn {
+            position: fixed;
+            top: 100px;
+            left: 10px;
+            z-index: 999999;
+
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+
+            padding: 5px 12px 5px 5px;
+
+            color: #3b2418;
+            background: #ffffff;
+            border: 1px solid #e5d2bd;
+            border-radius: 40px;
+
+            font-family: Georgia, serif;
+            font-size: 15px;
+            font-weight: bold;
+            font-style: normal;
+            text-decoration: none;
+
+            box-shadow: 0 4px 12px rgba(59,36,24,0.12);
+            transition: 0.3s ease;
+        }
+
+        .back-icon {
+            width: 38px;
+            height: 38px;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            background: #c49a6c;
+            color: #3b2418;
+            border-radius: 50%;
+
+            transition: 0.3s ease;
+        }
+
+        .back-btn:hover {
+            background: #3b2418;
+            color: white;
+            transform: translateX(-3px);
+        }
+
+        .back-btn:hover .back-icon {
+            background: #fff5e8;
+        }
+
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body{
+            font-family: 'Segoe UI', sans-serif;
+            /* font-family: Georgia, serif; */
+            min-height: 100vh;
+            background: white;
+        }
+
+        /* NAVBAR */
+
+        nav{
+            width: 100%;
+            height: 100px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 5%;
+            background-color: rgb(25,25,60);
+            color: white;
+            position: relative;
+            z-index: 100;
+        }
+
+        /* LOGO */
+
+        h1{
+            font-size: 3rem;
+            font-weight: 900;
+            white-space: nowrap;
+        }
+
+        nav span{
+            color: #0E9F9A;
+            font-size: 1.9rem;
+            font-weight: 900;
+        }
+
+        /* DESKTOP MENU */
+
+        ul{
+            width: 55%;
+            height: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            list-style: none;
+        }
+
+        li{
+            padding: 10px 15px;
+            position: relative;
+            font-size: 1.4rem;
+            font-weight: 900;
+            cursor: pointer;
+            transition: 0.4s ease;
+        }
+
+        li:hover{
+            color: #0E9F9A;
+        }
+
+        li::after{
+            content: "";
+            position: absolute;
+            width: 0;
+            height: 3px;
+            background: #0E9F9A;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            border-radius: 10px;
+            transition: 0.4s ease;
+        }
+
+        li:hover::after{
+            width: 70%;
+        }
+
+        /* HAMBURGER */
+
+        #menu{
+            display: none;
+        }
+
+        .menu-btn{
+            display: none;
+            flex-direction: column;
+            gap: 7px;
+            cursor: pointer;
+        }
+
+        .menu-btn div{
+            width: 32px;
+            height: 3px;
+            background: white;
+            border-radius: 5px;
+            transition: 0.4s ease;
+        }
+
+        /* CONTENT */
+
+        .text{
+            width: 100%;
+            min-height: 80vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 15px;
+        }
+
+        h2{
+            font-size: clamp(1.8rem, 5vw, 3rem);
+            font-weight: 900;
+            white-space: nowrap;
+        }
+
+        /* MOBILE RESPONSIVE */
+
+        @media(max-width: 768px){
+
+            nav{
+                height: 90px;
+                padding: 0 5%;
+            }
+
+            h1{
+                font-size: 2.5rem;
+            }
+
+            span{
+                font-size: 1.5rem;
+            }
+
+            /* SHOW HAMBURGER */
+
+            .menu-btn{
+                display: flex;
+            }
+
+            /* MOBILE MENU */
+
+            ul{
+                position: absolute;
+                top: 90px;
+                left: 0;
+                width: 100%;
+                height: auto;
+
+                background: rgb(25,25,60);
+
+                flex-direction: column;
+                justify-content: flex-start;
+                align-items: center;
+
+                gap: 15px;
+                padding: 0;
+
+                max-height: 0;
+                overflow: hidden;
+                opacity: 0;
+                visibility: hidden;
+
+                transition:
+                    max-height 0.7s ease,
+                    opacity 0.5s ease,
+                    padding 0.5s ease,
+                    visibility 0.5s;
+            }
+
+            /* OPEN MENU */
+
+            #menu:checked ~ ul{
+                max-height: 400px;
+                opacity: 1;
+                visibility: visible;
+                padding: 20px 0;
+            }
+
+            li{
+                width: 100%;
+                text-align: center;
+                padding: 12px;
+            }
+
+            /* HAMBURGER TO CROSS */
+
+            #menu:checked + .menu-btn div:nth-child(1){
+                transform: translateY(10px) rotate(45deg);
+            }
+
+            #menu:checked + .menu-btn div:nth-child(2){
+                opacity: 0;
+            }
+
+            #menu:checked + .menu-btn div:nth-child(3){
+                transform: translateY(-10px) rotate(-45deg);
+            }
+
+            /* CONTENT */
+
+            .text{
+                min-height: 80vh;
+            }
+
+        }
+
+        /* SMALL MOBILE */
+
+        @media(max-width: 400px){
+
+            h1{
+                font-size: 2rem;
+            }
+
+            span{
+                font-size: 1.3rem;
+            }
+
+            .menu-btn div{
+                width: 28px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav>
+
+        <h1>Web<span>Lab</span></h1>
+
+        <!-- CHECKBOX -->
+
+        <input type="checkbox" id="menu">
+
+        <!-- HAMBURGER BUTTON -->
+
+        <label for="menu" class="menu-btn">
+
+            <div></div>
+            <div></div>
+            <div></div>
+
+        </label>
+
+        <!-- NAVIGATION LINKS -->
+
+        <ul>
+
+            <li>Home</li>
+            <li>About</li>
+            <li>Course</li>
+            <li>Gallery</li>
+            <li>Contact</li>
+
+        </ul>
+
+    </nav>
+
+    <!-- MAIN CONTENT -->
+
+    <div class="text">
+
+        <h2>content one</h2>
+
+    </div>
+
+</body>
+</html>
