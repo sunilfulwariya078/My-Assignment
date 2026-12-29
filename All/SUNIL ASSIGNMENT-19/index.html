@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        body{
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: radial-gradient(rgba(150, 128, 128, 0.131),rgba(128, 128, 128, 0.671))
+        }
+          .info{
+            width: 100%;
+            text-align: center;
+            padding: 20px;
+            line-height: 2;
+        }
+         input{
+            display: none;
+        }
+        .type{
+            margin: 30px auto;
+            border-radius: 99px ;
+            padding: 10px 10px;
+            background: rgb(255, 255, 255);
+            width: fit-content;
+            font-weight: 900;
+            
+        }
+         label{
+            padding: 8px 15px 10px 15px;
+            border-radius: 99px;
+            transition: .7s;
+            cursor: pointer;
+        }
+         #month:checked + .m,
+        #year:checked + .y{
+            background: navy;
+            color: white;
+            border: 2px solid black;
+        }
+        .cards{
+            width: 90%;
+            margin: auto;
+            display: flex;align-items: center;justify-content: space-around;flex-wrap: wrap;
+        }
+         .card{
+            /* padding: 0 100px; */
+            min-width: 330px;
+            max-width: 400px;
+            line-height: 3;
+            text-align: center;
+            background: white;  
+            border-radius: 20px;
+            margin: 40px 0 40px 0;   
+            transition: 1s;
+            box-shadow: 0 0 20px 0.1px rgb(0,0,.2) ;
+        }
+        .c2{
+            padding: 4px;
+            background: linear-gradient(135deg,red,orange);
+            /* overflow: hidden; */
+            translate: 0 -5px;
+        }
+        .inner{
+            width: 100%;
+            /* display: none; */
+            background: white;
+            /* padding: 0px 100px; */
+            border-radius: 15px;
+            position: relative;
+        }
+         .most{
+            height: 30px;
+            background: red;
+            color: white;
+            position: absolute;
+            translate: 55% -50%;
+            /* top: 0; */
+            border-radius: 99px;
+            padding: 0 25px;
+            display: flex;align-items: center;justify-content: center;
+            font-size: small ;
+            font-weight: 700;
+
+        }
+        big{
+            font-size: 30px;
+            /* background: black; */
+        }
+        .chnge{
+            display: none;
+        }
+         body:has(#year:checked) .og{
+            display: none;
+        }
+                body:has(#year:checked) .chnge{
+            display: block;
+        }
+         .blue{
+            width: 90%;
+            background: rgba(0, 0, 255, 0.578);
+            border: none;
+            padding: 20px 0 17px 0;
+            color: white;
+            border-radius: 10px;
+            margin: 10px 0 10px 0;
+            font-size: 15px;
+            cursor: pointer;
+        }
+        .red{
+            background: red;
+        }
+        .blue:hover{
+            opacity: .7;
+        }
+        .card:hover{
+            transform: translate(0 ,-10px);
+        }
+
+
+    </style>
+</head>
+<body>
+    <div class="con">
+        <div class="info">
+            <h1>Choose Your Plan</h1>
+            <p>Simple Pricing for every stage of your project.</p>
+            <div class="type">
+                <input type="radio" name="type" id="month" checked>
+                <label for="month" class="m"><span>Monthly</span></label>
+                <input type="radio" name="type" id="year" checked>
+                <label for="year" class="y"><span>Yearly (save 20%)</span></label>
+            </div>
+            <div class="cards">
+                <div class="card c1">
+                <h1>Basic</h1>
+                <div class="og">
+                    <strong><big>$9</big></strong>/mo
+                </div>
+                <div class="chnge">
+                    <strong><big>$86</big></strong>/yr
+                </div>
+                <p>1 Website</p>
+                <p>Basic Support</p>
+                <p>1 GB Storage</p>
+                <button class="blue">Get Started</button>
+            </div>
+
+
+            <div class="card c2">
+                <div class="inner">
+                    <div class="most">MOST POPULAR</div>
+                    <h1>Pro</h1>
+                    <div class="og">
+                        <strong><big>$19</big></strong>/mo
+                    </div>
+                    <div class="chnge">
+                        <strong><big>$182</big></strong>/yr
+                    </div>
+                    <p>5 Website</p>
+                    <p>Priority Support</p>
+                    <p>10 GB Storage</p>
+                    <button class="blue red">Get Started</button>
+                </div>
+            </div>
+
+
+            <div class="card c3">
+                <h1>Business</h1>
+                <div class="og">
+                    <strong><big>$39</big></strong>/mo
+                </div>
+                <div class="chnge">
+                    <strong><big>$374</big></strong>/yr
+                </div>
+                <p>Unlimited Website</p>
+                <p>24/7 Support</p>
+                <p>50 GB Storage</p>
+                <button class="blue">Get Started</button>
+            </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
